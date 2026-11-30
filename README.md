@@ -6,6 +6,10 @@
 
 ![hero](assets/hero.jpg)
 
+**国内访问更快、图片不会挂的版本：[multi-model-ai-chat.app.workbuddy.host](https://multi-model-ai-chat.app.workbuddy.host/?sharecode=PJXSARGU6D)**
+
+<sub>GitHub 的图片走 Fastly CDN，国内加载经常失败。如果上文配图显示不出来，请看上面这个镜像站。</sub>
+
 </div>
 
 ---
